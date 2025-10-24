@@ -1,0 +1,133 @@
+/* Common page styles */
+.page-header {
+  margin-bottom: 32px;
+}
+
+.page-header h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.page-header p {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+/* Disease Prediction Styles */
+.disease-prediction {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.prediction-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+.symptom-selection {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.symptom-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+.symptom-chip {
+  padding: 8px 16px;
+  border: 1px solid #E0E0E0;
+  border-radius: 20px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.symptom-chip:hover {
+  background: #E3F2FD;
+  border-color: #007BFF;
+}
+
+.analyze-btn {
+  width: 100%;
+  margin-top: 24px;
+}
+
+.prediction-results {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.result-placeholder {
+  text-align: center;
+  color: #666;
+  padding: 40px 20px;
+}
+
+/* Report Analyzer Styles */
+.report-analyzer {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.analyzer-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.upload-section {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.upload-area {
+  border: 2px dashed #E0E0E0;
+  border-radius: 8px;
+  padding: 40px;
+  text-align: center;
+  margin-bottom: 24px;
+  transition: all 0.3s ease;
+}
+
+.upload-area:hover {
+  border-color: #007BFF;
+  background: #F0F8FF;
+}
+
+.upload-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.upload-hint {
+  font-size: 0.875rem;
+  color: #666;
+  margin-top: 8px;
+}
+
+.analysis-results {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .prediction-content,
+  .analyzer-content {
+    grid-template-columns: 1fr;
+  }
+}
